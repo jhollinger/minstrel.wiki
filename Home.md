@@ -1,3 +1,3 @@
 Welcome to the minstrel wiki!
 
-[Init Script Examples](Init)
+[Init Script Examples](Init Scripts)
